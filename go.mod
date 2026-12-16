@@ -11,7 +11,7 @@ require (
 	github.com/icinga/icinga-go-library v0.10.1-0.20261120133205-78014e578ac7
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/jmoiron/sqlx v1.4.0
-	github.com/mattn/go-sqlite3 v1.14.54
+	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/okzk/sdnotify v0.0.0-20180710141335-d9becc38acbd
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1
