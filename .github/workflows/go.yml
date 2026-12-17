@@ -18,3 +18,5 @@ jobs:
     uses: Icinga/github-actions/.github/workflows/go.yml@go-working-directory
     with:
       working-directory: tests
+      # Integration tests need services and run in integration-tests.yml.
+      test: false
