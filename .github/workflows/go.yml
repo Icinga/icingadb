@@ -13,3 +13,8 @@ permissions:
 jobs:
   go:
     uses: Icinga/github-actions/.github/workflows/go.yml@main
+
+  go-tests:
+    uses: Icinga/github-actions/.github/workflows/go.yml@go-working-directory
+    with:
+      working-directory: tests
